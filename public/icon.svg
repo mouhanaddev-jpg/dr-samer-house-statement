@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8a5a2b"/>
+      <stop offset="100%" stop-color="#2f6f62"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <!-- Background with squircle -->
+  <rect width="512" height="512" rx="110" fill="url(#bgGrad)"/>
+  <g filter="url(#shadow)">
+    <!-- House outline -->
+    <path d="M256 100 L400 220 L370 220 L370 380 C370 392 360 402 348 402 L164 402 C152 402 142 392 142 380 L142 220 L112 220 Z" fill="#ffffff" fill-opacity="0.95"/>
+    <!-- Door -->
+    <path d="M226 270 C226 256 238 244 256 244 C274 244 286 256 286 270 L286 402 L226 402 Z" fill="#8a5a2b"/>
+    <!-- Chart / Currency symbol overlay -->
+    <path d="M190 330 L220 300 L250 320 L310 260" stroke="#2f6f62" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <circle cx="310" cy="260" r="10" fill="#2f6f62"/>
+  </g>
+</svg>

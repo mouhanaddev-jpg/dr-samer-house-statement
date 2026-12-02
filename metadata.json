@@ -1,0 +1,8 @@
+{
+  "name": "Remix كشف حساب وفواتير بناء المنزل",
+  "description": "نظام كشف الحساب وفواتير بناء المنزل ومتابعة الديون والسداد — الدكتور سامر محمود عبدالله المناصرة",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
